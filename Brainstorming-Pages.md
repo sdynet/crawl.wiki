@@ -4,7 +4,7 @@
 
 * Improve allies micro-management
 
-* Unrand Idea
+* [Unrand Idea](https://github.com/sdynet/crawl/wiki/Unrand-Idea)
 
 ### Done Pages
 ***
