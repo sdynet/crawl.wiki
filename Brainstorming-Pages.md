@@ -6,7 +6,7 @@
 
 * [Unrand Idea](https://github.com/sdynet/crawl/wiki/Unrand-Idea)
 
-* Improve Qazlal
+* [Improve Qazlal](https://github.com/sdynet/crawl/wiki/Improve-Qazlal)
 
 ### Done Pages
 ***
