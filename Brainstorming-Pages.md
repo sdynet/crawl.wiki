@@ -4,7 +4,7 @@
 
 * Improve allies micro-management
 
-* Unrand idea
+* Unrand Idea
 
 ### Done Pages
 ***
