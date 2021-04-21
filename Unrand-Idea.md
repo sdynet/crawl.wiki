@@ -11,6 +11,7 @@
 * mask of the Dragon
 * rings of the Octopus King
 * Horn of Geryon
+* robe of Augmentation
 
 ## Fixes and Rebalancing
 ***
