@@ -8,6 +8,8 @@
 
 * [Improve Qazlal](https://github.com/sdynet/crawl/wiki/Improve-Qazlal)
 
+* [Rework Longblade](https://github.com/sdynet/crawl/wiki/Rework-Longblade)
+
 ### Done Pages
 ***
 
