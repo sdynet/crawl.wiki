@@ -6,11 +6,9 @@
 
 * [Unrand Idea](https://github.com/sdynet/crawl/wiki/Unrand-Idea)
 
-* [Improve Qazlal](https://github.com/sdynet/crawl/wiki/Improve-Qazlal)
-
 * [Rework Longblade](https://github.com/sdynet/crawl/wiki/Rework-Longblade)
 
-* Ideas for the gods
+* [Ideas for the gods](https://github.com/sdynet/crawl/wiki/Ideas-for-the-gods)
 
 ### Done Pages
 ***
