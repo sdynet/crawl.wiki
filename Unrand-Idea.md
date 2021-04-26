@@ -41,6 +41,7 @@
   * (sdynet): Just as wearing two-handed weapons makes it impossible to wear a shield, wearing this armor prevents wearing other armor. If wearing this, adds 27 to the wearer's Str/Int/Dex.
   * (CII): Give ponderous rF+ rC+ will+
   * (||||||): Give Animate Armor spell
+  * (roleperformance): Give a cleave to all weapons.
 
 * Morg:
   * (||||||): Remove.
