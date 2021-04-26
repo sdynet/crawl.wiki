@@ -10,6 +10,8 @@
 
 * [Rework Longblade](https://github.com/sdynet/crawl/wiki/Rework-Longblade)
 
+* Ideas for the gods
+
 ### Done Pages
 ***
 
