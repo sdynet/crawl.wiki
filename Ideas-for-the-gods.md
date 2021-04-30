@@ -1,6 +1,13 @@
 
 # Dithmenos
 ***
+See bcrawl
+
+* Reduce the cost of Shadow Step to 2-4
+* Rework Shadow Mimic:
+  * Start with the star zero.
+  * Mimic's specifications are exactly the same as the character.
+  * Instead, the probability of an effect occurring is (piety/8) + 5%.
 
 # Elyvilon 
 ***
