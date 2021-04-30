@@ -10,6 +10,8 @@
 
 * [Ideas for the gods](https://github.com/sdynet/crawl/wiki/Ideas-for-the-gods)
 
+* [Item idea](https://github.com/sdynet/crawl/wiki/Item-idea)
+
 ### Done Pages
 ***
 
