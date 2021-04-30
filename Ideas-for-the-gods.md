@@ -22,7 +22,7 @@ See bcadrencrawl
 # Qazlal
 ***
 Remove Elemental Force and add other power
-* Inner storm?
+* Inner Element?
 
 # Trog
 ***
