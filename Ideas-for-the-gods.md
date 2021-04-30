@@ -1,7 +1,7 @@
 
 # Dithmenos
 ***
-See bcrawl
+Much information about Mimick is hidden. This is not good for players.
 
 * Reduce the cost of Shadow Step to 2-4
 * Rework Shadow Mimic:
