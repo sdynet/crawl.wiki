@@ -26,3 +26,9 @@ Remove Elemental Force and add other power
 
 # Trog
 ***
+
+# Uskayaw
+***
+See bcrawl
+
+* Uskayaw's Grand Finale ability fully refills mana.
