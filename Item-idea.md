@@ -1,7 +1,12 @@
 Cloaks and hats have a colorful and interesting list of egos. However, other auxiliary armor, such as robes/gloves/boots, only have an (unimpressive) list of ordinary egos.
 
-Armour
+Robe
 ***
-Robe:
 * (bcrawl): Robes can have the new "magic recovery" ego, which doubles natural mana regeneration.
 * (sdynet): "Silent resistance" ego. This seems to be far too powerful. What penalty would be appropriate?
+
+Glove
+***
+
+Boots
+***
