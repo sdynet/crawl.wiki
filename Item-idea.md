@@ -7,6 +7,7 @@ Robe
 
 Glove
 ***
+* (sdynet)Jamadhar or Blade-nail gloves:
 
 Boots
 ***
