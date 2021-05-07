@@ -3,4 +3,5 @@ Cloaks and hats have a colorful and interesting list of egos. However, other aux
 Armour
 ***
 Robe:
-* Robes can have the new "magic recovery" ego, which doubles natural mana regeneration.(bcrawl)
+* (bcrawl): Robes can have the new "magic recovery" ego, which doubles natural mana regeneration.
+* (sdynet): "Silent resistance" ego. This seems to be far too powerful. What penalty would be appropriate?
