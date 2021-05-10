@@ -27,3 +27,5 @@ piece of Jiyva(passive): You get the piece of Jiyva. One piece of equipment that
 
 Essence collect(passive): Collect essence when killing enemies or acquiring piety. essence are counted in buff and used as a cost to power. The limit of the number of essence that can be gathered is the same as the current piety.
 
+Variant Friendly(passive): Fighting and Mutation skills cross-train each other.
+
