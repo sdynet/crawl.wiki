@@ -37,7 +37,7 @@ Imitation(channeling): Choose one of the absorbed artifact weapons. Jiyva's piec
 Convergence(channeling): You do convergence with Jiyva's piece. You acquire two or three Jiyva-only mutations while the convergence lasts. And, the more parts without equipment, the more mutations can be acquired. Also, you get a buff that matches the highest status while the convergence lasts(Str: might / Int: brilliance / Dex: agility). Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
 
 ### *5
-Slimify(channeling): While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. The HD of slimes determines your fighting skill level. During duration, when slime dies, you absorb them and restore HP/MP in proportion to their HD. Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
+Slimify(channeling): While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. During duration, when slime dies, you absorb them and restore HP/MP in proportion to their HD. Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
 
 ### *6
 Unlock the Slime Pits vaults(passive)
