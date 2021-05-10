@@ -29,3 +29,5 @@ Essence collect(passive): Collect essence when killing enemies or acquiring piet
 
 Variant Friendly(passive): Fighting and Mutation skills cross-train each other.
 
+1*
+Imitation(Channeling): Choose one of the absorbed artifact weapons. Jiyva's piece transforms into the weapon. When a player attacks an enemy, sometimes a transformed weapon attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. _(Cost: consume 0.3 Essence per every turn)_
