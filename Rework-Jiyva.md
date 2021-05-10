@@ -35,7 +35,7 @@ Imitation(Channeling): Choose one of the absorbed artifact weapons. Jiyva's piec
 ### *2
 
 ### *3
-Convergence(Channeling): You do convergence with Jiyva's piece. You acquire two or three Jiyva-only mutations while the convergence lasts. And, the more parts without equipment, the more mutations can be acquired. Also, you get a buff that matches the highest status while the convergence lasts(Str: might / Int: brilliance / Dex: agility). Low probability to remove bad mutations during duration. Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
+Convergence(Channeling): You do convergence with Jiyva's piece. You acquire two or three Jiyva-only mutations while the convergence lasts. And, the more parts without equipment, the more mutations can be acquired. Also, you get a buff that matches the highest status while the convergence lasts(Str: might / Int: brilliance / Dex: agility). Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
 ### *4
 
 ### *5
