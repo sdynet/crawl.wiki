@@ -19,6 +19,7 @@ God likes
 
 God unlikes
 * Apostasy (Jiyva will not return the weapon he has eaten so far.)
+* Canceling Channeling(Jiyva is pleased that you use the power of change, and does not ask for a price. However, he will be angry if you refuse to change.)
 
 ## Abilities
 ### *0
