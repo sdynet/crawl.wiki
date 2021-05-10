@@ -47,4 +47,8 @@ Unlock the Slime Pits vaults(passive)
 
 Lore perspective: Like Gozag and Trog, Jiyva will not be interested in spiritual communication with you. What Jiyva wants is Keep eating and endless physical change, and living things need a strong vitality to follow the path of change.
 
-Functional perspective: Most gods give players both offensive powers and defensive powers. It's just a difference in proportion and style. Therefore, Jiyva should be able to provide defensive assistance to the player, the problem is that most of the ways have already been used by other gods.
+Functional perspective: Most gods give players both offensive powers and defensive powers. It's just a difference in proportion and style. Therefore, Jiyva should be able to provide defensive assistance to the player, the problem is that most of the ways have already been used by other gods. (Skill boosting, Call meat shield, Escape, Protection from death, Buff gift, Status up, Etc, etc...)
+Here I came to attention the fighting skill because:
+ * The new Jiyva was designed as a god for warriors and magic-warriors, but it can nevertheless be useful for wizards also. Because It has an attractive and universal characteristic of raising HP. _(I'd like to explain how good this is, but I'll skip it because I'm afraid the content will become too vast.)_
+ * The permanent increase of HP is an area that has never been written by other gods.
+ * 
