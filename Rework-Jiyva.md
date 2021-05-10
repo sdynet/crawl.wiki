@@ -53,7 +53,8 @@ Here I came to attention the fighting skill because:
  * The permanent increase of HP is an area that has never been written by other gods.
  * Mechanisms that increase HP are difficult to balance. Therefore, it can be burdensome for developers to tamper with this mechanism. But if you use the Fighting skill, you don't have to worry. This is because there is no 'HP increase mechanism' in this game that is cleaner, more intuitive, and more balanced than the Fighting skill.
 
-**Why are Fighting skills and Transmutation skills cross-trained??**
+**Why are Fighting skills and Transmutation skills cross-trained?**
+
 Lore perspective: Natural selection. To survive must change, to change must survive. I think this connection fits well with the theme.
 
 Functional perspective:
