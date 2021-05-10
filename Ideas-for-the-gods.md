@@ -14,7 +14,7 @@ Much information about Mimick is hidden. This is not good for players.
 
 # Jiyva
 ***
-See bcadrencrawl
+[Rework Jiyva](https://github.com/sdynet/crawl/wiki/Rework-Jiyva)
 
 # Kikubaaqudgha
 ***
