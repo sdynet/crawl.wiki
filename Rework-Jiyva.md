@@ -52,3 +52,10 @@ Here I came to attention the fighting skill because:
  * The new Jiyva was designed as a god for warriors and magic-warriors, but it can nevertheless be useful for wizards also. Because It has an attractive and universal characteristic of raising HP. _(I'd like to explain how good this is, but I'll skip it because I'm afraid the content will become too vast.)_
  * The permanent increase of HP is an area that has never been written by other gods.
  * Mechanisms that increase HP are difficult to balance. Therefore, it can be burdensome for developers to tamper with this mechanism. But if you use the Fighting skill, you don't have to worry. This is because there is no 'HP increase mechanism' in this game that is cleaner, more intuitive, and more balanced than the Fighting skill.
+
+**Why are Fighting skills and Transmutation skills cross-trained??**
+Lore perspective: Natural selection. To survive must change, to change must survive. I think this connection fits well with the theme.
+
+Functional perspective:
+* Cross-training of fighting skill and Transmutation skill naturally encourages the use of a variety of tactics, instead of creating special abilities and forcing players to use them. In addition, responding to the changed environment with physical changes suits the theme.
+* Transmutaion skills can be useful for both warriors/magic warriors/magicians. As it is highly universal, it can create various play styles.
