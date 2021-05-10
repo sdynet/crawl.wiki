@@ -19,25 +19,25 @@ God likes
 
 God unlikes
 * Apostasy (Jiyva will not return the weapon he has eaten so far.)
-* Canceling Channeling(Jiyva is pleased that you use the power of change, and does not ask for a price. However, he will be angry if you refuse to change.)
+* Intentional channeling cancellation(Jiyva is pleased that you use the power of change, and does not ask for a price. However, them will be angry if you refuse to change.)
 
 ## Abilities
 ### *0
-piece of Jiyva(passive): You get the piece of Jiyva. One piece of equipment that is not worn contains debris from the Jiyva. Mark this area as melted. Obtain a temporary body mutation to match the area. Whenever enough piety is collected, sometimes it is moved to another area where no equipment is worn.
-
 Essence collect(passive): Collect essence when killing enemies or acquiring piety. essence are counted in buff and used as a cost to power. The limit of the number of essence that can be gathered is the same as the current piety.
+
+piece of Jiyva(passive): You get the piece of Jiyva. One piece of equipment that is not worn contains debris from the Jiyva. Mark this part as melted. Obtain a temporary body mutation to match the part. Whenever enough essence is collected, sometimes it is moved to another part where no equipment is worn. Also, if you have a bad mutation, it will remove one bad mutation and move on.
 
 Variant Friendly(passive): Fighting and Mutation skills cross-train each other.
 _(Comments - It seems to be too powerful from *0, but this takes into account the difficulty for players to serve Jiyva as it is now.)_
 ### *1
-Imitation(Channeling): Choose one of the absorbed artifact weapons. Jiyva's piece transforms into the weapon. When a player attacks an enemy, sometimes a transformed weapon attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. _(Cost: consume 0.3 Essence per every turn)_
+Imitation(Channeling): Choose one of the absorbed artifact weapons. Jiyva's piece transforms into the weapon. When a player attacks an enemy, sometimes a transformed weapon attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
 
 ### *2
 
 ### *3
-Convergence(Channeling): You do convergence with Jiyva's piece. You acquire two or three Jiyva-only mutations while the convergence lasts. And, the more parts without equipment, the more mutations can be acquired. Also, you get a buff that matches the highest status while the convergence lasts(Str: might / Int: brilliance / Dex: agility). _(Cost: consume 0.3 Essence per every turn)_
+Convergence(Channeling): You do convergence with Jiyva's piece. You acquire two or three Jiyva-only mutations while the convergence lasts. And, the more parts without equipment, the more mutations can be acquired. Also, you get a buff that matches the highest status while the convergence lasts(Str: might / Int: brilliance / Dex: agility). Low probability to remove bad mutations during duration. Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
 ### *4
-Low probability to remove bad mutations during duration.
+
 ### *5
 
 ### *6
