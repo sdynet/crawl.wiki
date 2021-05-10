@@ -1,11 +1,9 @@
 # How do we differentiate Jiyva from Xom?
-***
 Both are gods who a present mutations. This gift mechanism is very similar.
 >**What if it's not a mutation?**:
 Slime's main theme is not 'Mutation'. Then wouldn't Jiyva also not need to be bound by the factor of mutation?
 
 ## Initial Concept
-***
 I'd like to leave an act of eating an item. Because it was not only his identity, but also an interesting mechanism.
 
 I also try to maintain my ability to summon slime. I think this game has too much ability to call colleagues and makes gameplay complicated and messy, but I also feel that excluding the ability to call slime is a serious damage to the theme for Jiyva. _(Just like Trog hates magic. These concepts have come too far to throw away.)_
@@ -14,7 +12,7 @@ I will preserve some of the concept of giving mutations, but I want to focus on 
 
 Below is a specific draft.
 
-
+## Piety
 God likes
 * Eating artifact weapons. (Upon discovery, Jiyva takes that weapon.)
 * Eating a rare and strong being. (When you kill Named Monsters and 'Extremely Dangerous' Monsters, jiyva eats them.)
@@ -22,12 +20,23 @@ God likes
 God unlikes
 * Apostasy (Jiyva will not return the weapon he has eaten so far.)
 
-0*
+## Abilities
+### *0
 piece of Jiyva(passive): You get the piece of Jiyva. One piece of equipment that is not worn contains debris from the Jiyva. Mark this area as melted. Obtain a temporary body mutation to match the area. Whenever enough piety is collected, sometimes it is moved to another area where no equipment is worn.
 
 Essence collect(passive): Collect essence when killing enemies or acquiring piety. essence are counted in buff and used as a cost to power. The limit of the number of essence that can be gathered is the same as the current piety.
 
 Variant Friendly(passive): Fighting and Mutation skills cross-train each other.
-
-1*
+_(Comments - It seems to be too powerful from *0, but this takes into account the difficulty for players to serve Jiyva as it is now.)_
+### *1
 Imitation(Channeling): Choose one of the absorbed artifact weapons. Jiyva's piece transforms into the weapon. When a player attacks an enemy, sometimes a transformed weapon attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. _(Cost: consume 0.3 Essence per every turn)_
+
+### *2
+
+### *3
+
+### *4
+
+### *5
+
+### *6
