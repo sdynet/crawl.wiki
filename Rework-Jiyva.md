@@ -41,3 +41,10 @@ Slimify(channeling): While the effects persist, fellow slime/eyeballs with the n
 
 ### *6
 Unlock the Slime Pits vaults(passive)
+
+## Additional Description
+**Why use the Fighting skill instead of Invocation skill?**
+
+Lore perspective: Like Gozag and Trog, Jiyva will not be interested in spiritual communication with you. What Jiyva wants is Keep eating and endless physical change, and living things need a strong vitality to follow the path of change.
+
+Functional perspective: Most gods give players both offensive powers and defensive powers. It's just a difference in proportion and style. Therefore, Jiyva should be able to provide defensive assistance to the player, the problem is that most of the ways have already been used by other gods.
