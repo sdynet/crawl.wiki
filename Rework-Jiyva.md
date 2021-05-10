@@ -17,7 +17,7 @@ God likes
 * Eating artifact weapons. (Upon discovery, Jiyva takes that weapon.)
 * Eating a rare and strong being. (When you kill Named Monsters and 'Extremely Dangerous' Monsters, jiyva eats them.)
 
-God unlikes
+God un-likes
 * Apostasy (Jiyva will not return the weapon he has eaten so far.)
 * Intentional channeling cancellation(Jiyva is pleased that you use the power of change, and does not ask for a price. However, them will be angry if you refuse to change.)
 
