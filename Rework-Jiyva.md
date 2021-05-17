@@ -25,7 +25,7 @@ Consume(passive): You recover HP/MP in proportion to the amount of piety you acq
 Imitation(channeling): Choose one of the absorbed artifact weapons. When a you attacks an enemy, sometimes that weapon attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. Channeling is not cancelled until all piety is lost. _(Cost: consume 0.3 piety per every turn)_
 
 ### *1
-Slimify(Active): Coats your weapon with slime for a few turns, which turns the next enemy you hit with it into a slime. Monsters turn into slimes based on Your Fighting skill level. In any case, the effect ends after it has converted one monster. (cost: 10% max HP)
+Slimify(Active): Coats your weapon with slime for a few turns, which turns the next enemy you hit with it into a slime. Monsters turn into slimes based on Your Fighting skill level. In any case, the effect ends after it has converted one monster. _(cost: 10% max HP)_
 
 ???: While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. During duration, when slime dies, you absorb them and restore HP/MP in proportion to their HD. Channeling, once started, cannot be cancelled until it has exhausted its essence. _(Cost: consume 0.3 Essence per every turn)_
 
