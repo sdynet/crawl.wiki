@@ -21,7 +21,7 @@ God un-likes
 ## Abilities
 ### *0
 Consume(passive): Restore HP every time you use piety. Recovery's amount is proportional to Your Fighting skill level.
-Absorption(passive): If you move to a tile with slime, you absorb the slime and get a buff.
+Absorption(passive): If you move to a tile with slime(and eyeball), you absorb the slime and get a buff. You get a buff that matches the highest status while the absorption lasts(Str: might / Int: brilliance / Dex: agility)
 
 ### *1
 Slimify(Active): Coats your weapon with slime for a few turns, which turns the next enemy you hit with it into a slime. Monsters turn into slimes based on Your Fighting skill level. In any case, the effect ends after it has converted one monster. _(cost: 12% max HP, 3-4 piety)_
@@ -30,20 +30,7 @@ Slimify(Active): Coats your weapon with slime for a few turns, which turns the n
 Imitation(Active): Choose one of the absorbed artifact weapons. While this effect lasts, sometimes the weapon you choose when you attack the enemy also attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. _(Cost: Consume 0.3 piety each turn while the effect lasts.)_
 
 ### *5
-Great divide(channeling): While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. This effect ends after you pass five floors, while irrevocable. _(Cost: As you enter the next floor, Jiyva takes 25% of the items on the floor and gives you piety.)_
-### *5
-
+Great divide(Channeling): While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. This effect ends after you pass five floors, while irrevocable. _(Cost: As you enter the next floor, Jiyva takes 25% of the items on the floor and gives you piety.)_
 
 ### *6
 Unlock the Slime Pits vaults(passive)
-
-## Additional Description
-**Why use the Fighting skill instead of Invocation skill?**
-
-Lore perspective: Like Gozag and Trog, Jiyva will not be interested in spiritual communication with you. What Jiyva wants is Keep eating and endless physical change, and living things need a strong vitality to follow the path of change.
-
-Functional perspective: Most gods give players both offensive powers and defensive powers. It's just a difference in proportion and style. Therefore, Jiyva should be able to provide defensive assistance to the player, the problem is that most of the ways have already been used by other gods. (Skill boosting, Call meat shield, Escape, Protection from death, Buff gift, Status up, Etc, etc...)
-Here I came to attention the fighting skill because:
- * The new Jiyva was designed as a god for warriors and magic-warriors, but it can nevertheless be useful for wizards also. Because It has an attractive and universal characteristic of raising HP. _(I'd like to explain how good this is, but I'll skip it because I'm afraid the content will become too vast.)_
- * The permanent increase of HP is an area that has never been written by other gods.
- * Mechanisms that increase HP are difficult to balance. Therefore, it can be burdensome for developers to tamper with this mechanism. But if you use the Fighting skill, you don't have to worry. This is because there is no 'HP increase mechanism' in this game that is cleaner, more intuitive, and more balanced than the Fighting skill.
