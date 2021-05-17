@@ -20,18 +20,17 @@ God un-likes
 
 ## Abilities
 ### *0
-Consume(passive): You recover HP/MP in proportion to the amount of piety you acquire.
-
-Imitation(channeling): Choose one of the absorbed artifact weapons. When a you attacks an enemy, sometimes that weapon attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. Channeling is not cancelled until all piety is lost. _(Cost: consume 0.3 piety per every turn)_
+Consume(passive): Restore HP every time you use piety. Recovery's amount is proportional to Your Fighting skill level.
+Absorption(passive): If you move to a tile with slime, you absorb the slime and get a buff.
 
 ### *1
-Slimify(Active): Coats your weapon with slime for a few turns, which turns the next enemy you hit with it into a slime. Monsters turn into slimes based on Your Fighting skill level. In any case, the effect ends after it has converted one monster. _(cost: 10% max HP)_
-
-???: While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. During duration, when slime dies, you absorb them and restore HP/MP in proportion to their HD. Channeling, once started, cannot be cancelled until it has exhausted its essence. _(Cost: consume 0.3 Essence per every turn)_
+Slimify(Active): Coats your weapon with slime for a few turns, which turns the next enemy you hit with it into a slime. Monsters turn into slimes based on Your Fighting skill level. In any case, the effect ends after it has converted one monster. _(cost: 12% max HP, 3-4 piety)_
 
 ### *3
-Convergence(channeling): You do convergence with Jiyva's piece. You acquire two or three Jiyva-only mutations while the convergence lasts. And, the more parts without equipment, the more mutations can be acquired. Also, you get a buff that matches the highest status while the convergence lasts(Str: might / Int: brilliance / Dex: agility). Channeling, once started, cannot be cancelled until it has exhausted its essence. _(Cost: consume 0.3 Essence per every turn)_
+Imitation(Active): Choose one of the absorbed artifact weapons. While this effect lasts, sometimes the weapon you choose when you attack the enemy also attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. _(Cost: Consume 0.3 piety each turn while the effect lasts.)_
 
+### *5
+Great divide(channeling): While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. This effect ends after you pass five floors, while irrevocable. _(Cost: As you enter the next floor, Jiyva takes 25% of the items on the floor and gives you piety.)_
 ### *5
 
 
