@@ -19,7 +19,6 @@ God likes
 
 God un-likes
 * Apostasy (Jiyva will not return the weapon he has eaten so far.)
-* Intentional channeling cancellation(Jiyva is pleased that you use the power of change, and does not ask for a price. However, them will be angry if you refuse to change.)
 
 ## Abilities
 ### *0
@@ -31,13 +30,13 @@ Variant friendly(passive): Fighting and Mutation skills cross-train each other.
 _(Comments - It seems to be too powerful from *0, but this takes into account the difficulty for players to serve Jiyva as it is now.)_
 
 ### *1
-Imitation(channeling): Choose one of the absorbed artifact weapons. Jiyva's piece transforms into the weapon. When a you attacks an enemy, sometimes a transformed weapon attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
+Imitation(channeling): Choose one of the absorbed artifact weapons. Jiyva's piece transforms into the weapon. When a you attacks an enemy, sometimes a transformed weapon attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. Channeling, once started, cannot be cancelled until it has exhausted its essence. _(Cost: consume 0.3 Essence per every turn)_
 
 ### *3
-Convergence(channeling): You do convergence with Jiyva's piece. You acquire two or three Jiyva-only mutations while the convergence lasts. And, the more parts without equipment, the more mutations can be acquired. Also, you get a buff that matches the highest status while the convergence lasts(Str: might / Int: brilliance / Dex: agility). Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
+Convergence(channeling): You do convergence with Jiyva's piece. You acquire two or three Jiyva-only mutations while the convergence lasts. And, the more parts without equipment, the more mutations can be acquired. Also, you get a buff that matches the highest status while the convergence lasts(Str: might / Int: brilliance / Dex: agility). Channeling, once started, cannot be cancelled until it has exhausted its essence. _(Cost: consume 0.3 Essence per every turn)_
 
 ### *5
-Slimify(channeling): While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. During duration, when slime dies, you absorb them and restore HP/MP in proportion to their HD. Channeling is canceled if there is not enough essence. _(Cost: consume 0.3 Essence per every turn)_
+Slimify(channeling): While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. During duration, when slime dies, you absorb them and restore HP/MP in proportion to their HD. Channeling, once started, cannot be cancelled until it has exhausted its essence. _(Cost: consume 0.3 Essence per every turn)_
 
 ### *6
 Unlock the Slime Pits vaults(passive)
