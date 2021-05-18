@@ -33,4 +33,3 @@ Imitation(Active): Choose one of the absorbed artifact weapons. While this effec
 Great divide(Channeling): While the effects persist, fellow slime/eyeballs with the names of the enemies you've absorbed come out of your body. The probability of slime appearing increases or decreases depending on the amount of damage you've suffered. Your Fighting skill level determines the HD of slimes. This effect ends after you pass five floors, while irrevocable. _(Cost: As you enter the next floor, Jiyva takes 25% of the items on the floor and gives you piety.)_
 
 ### *6
-Unlock the Slime Pits vaults(passive)
