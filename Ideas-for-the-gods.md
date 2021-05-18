@@ -18,6 +18,9 @@ Much information about Mimick is hidden. This is not good for players.
 
 # Kikubaaqudgha
 ***
+# L
+***
+Sending deported enemies into random layers.
 
 # Qazlal
 ***
