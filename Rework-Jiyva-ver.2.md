@@ -24,6 +24,7 @@ Imitation(active): Choose one of the absorbed artifact weapons. While this effec
 
 ### *5
 Adaptation(active): You can use this force to select one of the three essences and obtain the effect of that integer semi-permanently. This force is deactivated immediately after use, and is reactivated after obtaining sufficient piety. On the second use, you can choose between the two except essense. After selecting the last remaining essense from the third use, the next time three essences can be selected from the beginning again. In proportion to your fighting skill level, the number of pieties needed to charge decreases. _(cost: none)_
+(Borrowed from Ixool the masked god)
 
 **Dissolution's essences:**
  * gain Slimify(active): Coats your weapon with slime for a few turns, which turns the next enemy you hit with it into a slime. Monsters turn into slimes based on Your Fighting skill level. In any case, the effect ends after it has converted one monster. _(cost: 3-4 piety)_
