@@ -32,7 +32,7 @@ Adaptation(active): You can use this force to select one of the three essences a
 
 **Terror's essense:**
  * Your close-up attacks sometimes give the enemy an engulf effect.
- * When you are attacked, you sometimes use chaming for the enemy you attacked.
+ * When you are attacked, you sometimes use charming for the enemy you attacked.
  * Killing enemies sometimes activates the mimesis buff
 
 **Predation's essense:**
