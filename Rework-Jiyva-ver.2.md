@@ -4,10 +4,10 @@
 ## Piety
 God likes
 * Eating artifact weapons. (If player sees the item, Jiyva takes that weapon.)
-* Eating a rare and strong being. (When you kill Named Monsters and 'Extremely Dangerous' Monsters, jiyva takes them.)
+* Eating a rare and strong being. (When you kill Named Monsters and 'Extremely Dangerous' Monsters, Jiyva takes them.)
 
-God un-likes
-* Apostasy (Jiyva will not return the weapon he has eaten so far.)
+God dis-likes
+* Apostasy (Jiyva will not return the weapon they have eaten so far.)
 
 ## Abilities
 ### *0 
@@ -41,7 +41,6 @@ Adaptation(active): You can use this force to select one of the three essences a
  * If you're hit by a non-magic projectile, sometime you recover half the damage.
  * Sometimes you swallow an attacker when you're attacked close. Duration increases and decreases in proportion to enemy strength and player's fighting skill level. Share half of the damage with enemies swallowed over the duration. Swallowed enemy during the duration outputs screaming or rebellious messages, and Jiyva hums. You get might+haste for extremely short periods of time if swallowed enemy dies over duration.
 
-(bad: changed of->who in opening line)
 
 (bad: 0* effect is unclear, will this be like quaffing cancellation and then enemies treat you as neutral? what does 'enemies will not recognize you' mean? can you define it in terms of existing mechanics or concrete behaviors, like 'treats you as an allied creature'? also, how long without visible enemies before you get the buff? if you duck away and break LOS do you get it?)
 (bad: 1*, first this is a really cool idea. who chooses the nearest wall if there is a tie? is there a max distance away or is edge of LOS OK? is this form of 'not recognized the same as earlier, or is it more like no longer having LOS because you are effectively in/behind a wall?)
