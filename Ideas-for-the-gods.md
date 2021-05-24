@@ -20,6 +20,7 @@ Much information about Mimick is hidden. This is not good for players.
 
 # Kikubaaqudgha
 ***
+ * Remove power's MP cost. And only use piety.
 Give him a fun passive.
 
 # L
