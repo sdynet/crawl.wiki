@@ -6,7 +6,7 @@ God likes
 * Eating artifact weapons. (Upon discovery, Jiyva takes that weapon.)
 * Eating a rare and strong being. (When you kill Named Monsters and 'Extremely Dangerous' Monsters, jiyva takes them.)
 
-God dis-likes
+God un-likes
 * Apostasy (Jiyva will not return the weapon he has eaten so far.)
 
 ## Abilities
@@ -44,8 +44,6 @@ Adaptation(active): You can use this force to select one of the three essences a
 (bad: changed of->who in opening line)
 
 (bad: what does discovery entail? when a player sees the item? w.r.t Jivya eating artifacts)
-
-(bad: un->dis in un-likes)
 
 (bad: 0* effect is unclear, will this be like quaffing cancellation and then enemies treat you as neutral? what does 'enemies will not recognize you' mean? can you define it in terms of existing mechanics or concrete behaviors, like 'treats you as an allied creature'? also, how long without visible enemies before you get the buff? if you duck away and break LOS do you get it?)
 (bad: 1*, first this is a really cool idea. who chooses the nearest wall if there is a tie? is there a max distance away or is edge of LOS OK? is this form of 'not recognized the same as earlier, or is it more like no longer having LOS because you are effectively in/behind a wall?)
