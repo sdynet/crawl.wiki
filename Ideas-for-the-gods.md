@@ -20,6 +20,8 @@ Much information about Mimick is hidden. This is not good for players.
 
 # Kikubaaqudgha
 ***
+Give him a fun passive.
+
 # L
 ***
 Sending deported enemies into random layers.
