@@ -21,7 +21,9 @@ Much information about Mimick is hidden. This is not good for players.
 # Kikubaaqudgha
 ***
  * Remove power's MP cost. And only use piety.
-Give him a fun passive.
+Give him a fun passive. Maybe, Pain Mirror? Of course, this is an idea assuming that Yred has lost his pain mirror in the future.
+ex)
+>You sometimes get a 'Pain Mirror' buff when you get damaged. The duration of this effect is affected by the Necromancy skill level. The probability of obtaining the 'Pain Mirror' buff increases with the greater the damage suffered.
 
 # L
 ***
