@@ -1,5 +1,5 @@
 # Jiyva the predator, a god who collects lethal shape. 
->Jiyva is an ancient god who emerged with the birth of life. Jiyva enjoys hunting and eating prey, and is constantly studying and collecting effective shapes and lethal means.
+>Jiyva is an ancient god who emerged with the birth of life. Jiyva enjoys hunting and eating prey, and is constantly studying and collecting effective shapes and lethal means. Slime is one of the lethal predators they have ever createred, and is favored by Jiyva.
 
 ## Piety
 God likes
