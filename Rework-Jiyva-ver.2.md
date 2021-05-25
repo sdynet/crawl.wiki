@@ -11,13 +11,10 @@ God dis-likes
 
 ## Abilities
 ### *0 
-mimesis(passive): If there's no enemy in sight, you get the 'mimesis' buff. In this state, killing an enemy will result in the loss of buffs, your appearance which will turn into an enemy. Enemies don't recognize you while this effect lasts .
+Mimesis(passive): When you kill an enemy, you get the 'mimesis' buff. Also, your tile turn into the enemy. While the effect persists, all enemies become friendly natural. This buff disappears after a short period of time, or if you attack the enemy(But using active power does not undo this effect). If you lose the buff, you get the '-mimesis' debuff. This debuff works when the enemy is not in sight, and is removed after 5-10 turns.
 
 ### *1
-Raid(active): You swallow one adjacent random enemy and seep into the nearest wall. During the duration, it is possible to move from wall tiles (limited to wall tiles in contact with floor tiles). The enemy doesn't recognize you in this state. When the duration ends or comes out of the wall, spit out the enemy swallowed at the next turn. At this point, you are temporarily fascinated by the enemy(even with clarity, this fascination effect is unstoppable. Duration increases in proportion to fighting skill levels. _(cost: 6% max HP, 2-3 piety)_
-
-### *2
-get rCorr(passive)
+Isolation(active): This power can only be used adjacent to the wall. You swallow one adjacent random enemy and seep into the nearest wall. You get the Passwall(green) buff at the same time. During the duration, you are possible to move from wall tiles (limited to wall tiles in contact with floor tiles). When the duration of the buff ends, you are moved to a floor tile close to the wall, spit out the enemy swallowed. Duration increases in proportion to fighting skill levels. _(cost: 6% max HP, 2-3 piety)_
 
 ### *3
 Imitation(active): Choose one of the absorbed artifact weapons. While this effect lasts, sometimes the weapon you choose when you attack the enemy also attacks the enemy. The proficiency of the weapon is determined by your Fighting skill level, and the smaller and lighter the weapon, the more likely it is to attack, and the larger and heavier the weapon, the less likely it is to attack the enemy. Duration increases in proportion to fighting skill levels. _(cost: 6% max HP, 2-3 piety)_
@@ -40,10 +37,6 @@ Adaptation(active): You can use this force to select one of the three essences a
  * Your close attacks occasionally vampire the enemy and drain the target. This vampire/drain effect ignores species and resistance.
  * If you're hit by a non-magic projectile, sometime you recover half the damage.
  * Sometimes you swallow an attacker when you're attacked close. Duration increases and decreases in proportion to enemy strength and player's fighting skill level. Share half of the damage with enemies swallowed over the duration. Swallowed enemy during the duration outputs screaming or rebellious messages, and Jiyva hums. You get might+haste for extremely short periods of time if swallowed enemy dies over duration.
-
-
-(bad: 0* effect is unclear, will this be like quaffing cancellation and then enemies treat you as neutral? what does 'enemies will not recognize you' mean? can you define it in terms of existing mechanics or concrete behaviors, like 'treats you as an allied creature'? also, how long without visible enemies before you get the buff? if you duck away and break LOS do you get it?)
-(bad: 1*, first this is a really cool idea. who chooses the nearest wall if there is a tie? is there a max distance away or is edge of LOS OK? is this form of 'not recognized the same as earlier, or is it more like no longer having LOS because you are effectively in/behind a wall?)
 
 (bad: 5*, fixed a couple typos w.r.t 'essence' and other small things, here are some line notes
 You can use this force to select one of the three essences and obtain the effect of that integer semi-permanently.
