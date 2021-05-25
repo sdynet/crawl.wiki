@@ -11,7 +11,7 @@ God dis-likes
 
 ## Abilities
 ### *0 
-Mimesis(passive): When you kill an enemy, you get the 'mimesis' buff. Also, your tile turn into the enemy. While the effect persists, all enemies become friendly natural. This buff disappears after a short period of time, or if you attack the enemy(But using active power does not undo this effect). If you lose the buff, you get the '-mimesis' debuff. This debuff works when the enemy is not in sight, and is removed after 5-10 turns.
+Mimesis(passive): When you kill an enemy, you get the 'mimesis' buff. Also, your tile turn into the enemy. While the effect persists, all enemies become friendly natural. This buff disappears after a short period of time, Or if you do anything other than wait(.)/movement/use of God's power. If you lose the buff, you get the '-mimesis' debuff. This debuff works when the enemy is not in sight, and is removed after 5-10 turns.
 
 ### *1
 Isolation(active): This power can only be used adjacent to the wall. You swallow one adjacent random enemy and seep into the nearest wall. You get the Passwall(green) buff at the same time. During the duration, you are possible to move from wall tiles (limited to wall tiles in contact with floor tiles). When the duration of the buff ends, you are moved to a floor tile close to the wall, spit out the enemy swallowed. Duration increases in proportion to fighting skill levels. _(cost: 6% max HP, 2-3 piety)_
