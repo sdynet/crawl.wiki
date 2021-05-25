@@ -29,8 +29,8 @@ Adaptation(active): You can use this force to select one of the three essences a
  * Slimes have a short duration, and in the event of disappearance or death, they cause corrosion damage around and restore your HP/MP.
 
 **Terror's essense:**
- * Your close-up attacks sometimes give the enemy an engulf effect.
- * When you are attacked, you sometimes use charming for the enemy you attacked.
+ * Your melee attacks sometimes engulf.
+ * When you are attacked, you have a chance to charm the attacker.
  * Killing enemies sometimes activates the mimesis buff
 
 **Predation's essence:**
@@ -54,12 +54,6 @@ In proportion to your fighting skill level, the number of pieties needed to char
 (bad: Dissolution's essence, I edited this line
  * When you are attacked, your body releases slimes named after the creatures that Jiyva has taken.
 but does it have any mechanical effects or is it just neat? Also, I think it could use a little more pre-amble. Jivya 'taking' named or interesting monsters that you kill is sort of a side note earlier and isn't otherwise used, I honestly forgot that new Jivya did this when I got to this section. Also, how large is the corrosion damage area? 3x3 burst centered on the slime? does it exclude you/allies or is it more like an inner flame effect?)
-
-(bad: Terror's Essence
-* Your close-up attacks sometimes give the enemy an engulf effect.
->> * Your melee attacks sometimes engulf.
-* When you are attacked, you sometimes use charming for the enemy you attacked.
->> * When you are attacked, you have a chance to charm the attacker.)
 
 (bad: Predation's Essence
 Your close attacks occasionally vampire the enemy and drain the target. This vampire/drain effect ignores species and resistance.
