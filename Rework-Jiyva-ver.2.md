@@ -29,7 +29,7 @@ lethal gift(just once): It selects one of the three themes and permanently acqui
 
 **Terror:**
  * gain Slimify(active): Coats your weapon with slime for a few turns, which gives the next enemy a 'Slimify' debuff. The enemy becomes slime upon death and propagates the Slimify debuff to enemies in the surrounding 3x3 tiles. (cost: 12% max HP, 8-12 piety)
- * Mimesis/Isolation/Imitation's duration increased by 100%
+ * Mimesis/Isolation/Imitation's duration increased by 30%
 
 **brutishness:**
  * You and your imitation weapon is melee attacks sometimes vampire/corrosion. The probability of this effect being triggered increases with the lower your current HP.
