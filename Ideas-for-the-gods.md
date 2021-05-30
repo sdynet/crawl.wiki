@@ -25,6 +25,12 @@ Give him a fun passive. Maybe, Pain Mirror? Of course, this is an idea assuming 
 ex)
 >You sometimes get a 'Pain Mirror' buff when you get damaged. The duration of this effect is affected by the Necromancy skill level. The probability of obtaining the 'Pain Mirror' buff increases with the greater the damage suffered.
 
+## Rework idea
+ * Receive Corpses -> passive
+   * If there is no corpses in your sight, the spell handling the corpses consumes HP and piety instead of MP and immediately call the undead.
+
+ 
+
 # L
 ***
 Sending deported enemies into random layers.
