@@ -38,7 +38,7 @@ ex)
 
  * Remove Brand Weapon With Pain
 
- * Your projection is passing through your undeads.
+ * Your projectile is passing through your undeads.
 
  * Army of the Dead (New passive)
    * All friendly undeads in sight have been changed to 'extremely fast'. Friend the Undead (faith/20) is resurrected with a % chance of being ghosted (same as the lost ghost effect).
