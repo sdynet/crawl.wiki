@@ -29,9 +29,19 @@ ex)
  * Receive Corpses -> passive
    * If there is no corpses in your sight, the spell handling the corpses consumes HP and piety instead of MP and immediately call the undead.
 
- 
+ * Invork Torment
+   * Brand all non-magic melee/launcher attacks with pain. Sometimes, when a player kills an enemy, it gives a weak effect to all enemies throughout the field. The higher the HD of the enemy killed, the higher the probability
 
+ * Remove give rTorment
+
+ * You get a Necronomicon as soon as you have six stars.
+
+ * Remove Brand Weapon With Pain
+
+ * 
+ 
 # L
+
 ***
 Sending deported enemies into random layers.
 
