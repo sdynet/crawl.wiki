@@ -1,4 +1,4 @@
-![Rework Jiyvas](https://drive.google.com/file/d/1cFhoZiNNGYikmvGd_uVc-4VnBQiSM15h/view?usp=sharing)
+[Summary Plot](https://drive.google.com/file/d/1cFhoZiNNGYikmvGd_uVc-4VnBQiSM15h/view?usp=sharing)
 
 # Jiyvas
 >Jiyva is an ancient god who emerged with the birth of life. They have three egos.
