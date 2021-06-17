@@ -9,6 +9,8 @@ Need to adjust: orb
 ## Summoning
 Stable: illusion
 
-Need idea: elements, dance
+Need idea: dance
+ * elements
+   * The allies appears next to the enemy with the highest HD.
 
 Need to adjust: swarm, pentagram, ranger
