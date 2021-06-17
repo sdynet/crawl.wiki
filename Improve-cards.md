@@ -9,8 +9,10 @@ Need to adjust: orb
 ## Summoning
 Stable: illusion
 
-Need idea: dance
+Need idea:
  * elements
    * (sdynet) The allies appears next to the enemy with the highest HD.
+ * dance
+   * (sdynet) Dancing weapon is a multi-brand weapon. Anti-magic is always included, and distortion never appears.
 
 Need to adjust: swarm, pentagram, ranger
