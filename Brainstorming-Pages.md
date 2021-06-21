@@ -1,6 +1,6 @@
 ### Active Pages
 ***
-* Improve cards
+* [Improve cards](https://github.com/sdynet/crawl/wiki/Improve-cards)
 
 * Improve allies micro-management
 
