@@ -14,4 +14,4 @@ Boots
 
 Crystal Plate armour
 ***
-This needs to be differentiated from the golden dragon armor. Why don't we raise the AC to 27 and give Ponderousnessas the default option?
+* (sdynet): This needs to be differentiated from the golden dragon armor. Why don't we raise the AC to 27 and give Ponderousnessas the default option?
