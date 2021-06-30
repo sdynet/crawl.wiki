@@ -18,5 +18,8 @@ Crystal Plate armour
 
 Ego
 ***
- * Charge: Evocable item's spell power +25
+ * (sdynet) Charge: Evocable item's spell power +25
    * Add ring of charging. This ego can appear as an option for artifact items.
+
+ * (sdynet) (Reduced willpower): Reduce the enemy's willpower by one level (40).
+   * this add to anti magic effects. Or pain?
