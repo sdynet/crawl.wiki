@@ -23,3 +23,4 @@ Ego
 
  * (sdynet) (Reduced willpower): Reduce the enemy's willpower by one level (40).
    * this add to anti magic effects. Or pain?
+   * A hat that reduces the willpower of everyone (enemies and players and allies) by one level (40).
