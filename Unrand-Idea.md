@@ -74,6 +74,9 @@
 * Staff of Wucad Mu:
   * (Anonymous): Eliminate temporary intelligence reduction effects from side effects
 
+* Undeadhunter:
+  * (sdynet): Call the friendly undead. And give rN++ instead rN+
+
 ### To Be Looked At
 
 ## Reworks
