@@ -18,6 +18,7 @@ Much information about Mimick is hidden. This is not good for players.
 
 [Rework Jiyva(ver.2)](https://github.com/sdynet/crawl/wiki/Rework-Jiyva-ver.2)
 
+[Rework Jiyva(ver.3)](https://github.com/sdynet/crawl/wiki/Rework-Jiyva-ver.3)
 # Kikubaaqudgha
 ***
  * Remove power's MP cost. And only use piety.
