@@ -18,6 +18,6 @@ Need idea:
    * (sdynet)Reduce the type of shooter to three.
      * 0 lv: 1~2 centaur warrior
      * 1 lv: 1 naga sharpshooter and  1~2 centaur warrior
-     * 2 lv: 1 deep elf master archer and 1~2 naga sharpshooter
+     * 2 lv: 2~3 naga sharpshooter
 
 Need to adjust: swarm, pentagram
