@@ -15,6 +15,9 @@ Need idea:
  * dance
    * (sdynet) Dancing weapon is a multi-brand weapon. Anti-magic is always included, and distortion never appears.
  * ranger
-   * (sdynet)Reduce the tier to two levels.
+   * (sdynet)Reduce the type of shooter to three.
+     * 0 lv: 1~2 centaur warrior
+     * 1 lv: 1 naga sharpshooter and  1~2 centaur warrior
+     * 2 lv: 1 deep elf master archer and 1~2 naga sharpshooter
 
 Need to adjust: swarm, pentagram
