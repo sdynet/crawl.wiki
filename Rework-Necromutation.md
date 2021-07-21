@@ -14,6 +14,6 @@ Increases accuracy rate from 1 to 10
 AC+6
 rN +3, rC +1, Will +1,
 Poison, decay, disease, torment, mutated immunity.
-Sacramental vulnerability. No Sacramental weapon.
+Holy vulnerability. Use not Holy weapon.
 Destination of Dispel Undead target
-Paralysed between 1 and 5 turns during the exhibition (decreases the number of turns due to increased spel power)
+Paralysed between 1 and 5 turns during the cast (decreases the number of turns due to increased spell power)
