@@ -11,7 +11,7 @@ rN+3, get Torment immunity.
 
 10% increase in damage to all (including yourself) thing in sight
 
-### Cigotubi's Necromutation
+### Cigotuvi's Necromutation
 L8 necro
 
 Add drain brand to melee and launcher attack
