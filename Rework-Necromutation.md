@@ -9,3 +9,11 @@ rN+3, get Torment immunity.
 
 Cigotubi's Necromutation
 L8 necro
+Add drain brand to melee and launcher attack
+Increases accuracy rate from 1 to 10
+AC+6
+rN +3, rC +1, Will +1,
+Poison, decay, disease, torment, mutated immunity.
+Sacramental vulnerability. No Sacramental weapon.
+Destination of Dispel Undead target
+Paralysed between 1 and 5 turns during the exhibition (decreases the number of turns due to increased spel power)
