@@ -1,0 +1,1 @@
+This spell is a very old magic, full of old and complex features.This spell doesn't do much for both wizards and warriors. So I'm going to divide this spell into two and specialize for each warrior and wizard.
