@@ -1,3 +1,6 @@
+Inactive
+
+Rework Longblade
 ## Issues
 ***
 Problem: Riposte can only be used by players and monsters cannot be used.
