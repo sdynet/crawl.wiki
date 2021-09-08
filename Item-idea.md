@@ -16,6 +16,10 @@ Crystal Plate armour
 ***
 * (sdynet): This needs to be differentiated from the golden dragon armor. Why don't we raise the AC to 27 and give Ponderousnessas the default option?
 
+Elven bow
+***
+It has the same performance as a shortbow, but it cannot be 'enchant'. The arrows fired through this bow can pass without damaging the summoned ally.
+
 Ego
 ***
  * (sdynet) Charge: Evocable item's spell power +25
