@@ -25,8 +25,8 @@ Comon brand list(launcher)
  * portal
 
 Special(melee/launcher)
- * holy(+corona)
+ * holy
  * distortion(+protection)
  * speed
- * pain(+vorpal)
+ * pain
  * chaos
