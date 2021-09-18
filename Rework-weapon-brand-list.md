@@ -3,7 +3,7 @@ There are too many brands of weapons, and they are inconsistent with the conditi
 First, we divide the brand into two categories.
 
 Comon, Special
- * Comon brands can be created naturally. However, special brands can only be obtained from the weapon brand scroll. Or artifact.
+ * Comon brands can be created naturally. However, special brands can only be obtained from the weapon brand scroll. Or artifact. Or god's power.
  * Weapon brand scrolls are now becoming more rare, and brand lists only deal with special brands. Instead, scrolling allows you to choose between three random special brands.
 
 Comon brand list(melee)
