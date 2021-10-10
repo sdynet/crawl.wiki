@@ -11,6 +11,10 @@ Much information about Mimick is hidden. This is not good for players.
 
 # Elyvilon 
 ***
+ * *1 - guardian spirits
+ * *2 - Heal Other: Calm down the enemy and heal the player.
+ * *3 - HP and MP + (Piety/10. Limit 15)
+ * *4 - Divine Protection: Purifying the player. During the duration, the player's MP recovers by 50% of the damage each time it is damaged by the enemy. In addition, during this period, if a player receives a fatal blow leading to death, the damage is invalidated and the piety is consumed in large quantities.
 
 # Jiyva
 ***
