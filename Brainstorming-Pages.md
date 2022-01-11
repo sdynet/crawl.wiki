@@ -16,3 +16,5 @@
 ### Inactive Pages
 ***
 * [Rework Longblade](https://github.com/sdynet/crawl/wiki/Rework-Longblade)
+
+* [Off hand punch]
