@@ -17,4 +17,4 @@
 ***
 * [Rework Longblade](https://github.com/sdynet/crawl/wiki/Rework-Longblade)
 
-* [Off hand punch]
+* [Off hand punch](https://github.com/sdynet/crawl/wiki/Off-hand-punch)
