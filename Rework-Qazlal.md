@@ -11,7 +11,7 @@ First of all, the most difficult thing is the problem 1, but when I try to take 
 
 1*: Storm shield(Passive)
  * Rfml
- * Increase All damage(Including cloud): (3 + Invocation) %
+ * Harm
 
 2*: Upheaval(Active)
 
