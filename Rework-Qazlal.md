@@ -1,5 +1,5 @@
 Personally, I think the problem with Qazlal.
-1. The very beginning is too hard because of the noise agog before the specs are stacked.
+1. The very beginning is too hard because of the noise before the specs are stacked.
 2. If you have not high skill of invocation, it's poop, but the cost of power is too high, and the bad synegy rolls as it is linked to 1.
 3. There is no job synergy other than a warrior.
 4. When you go to Abyss, Qaz is junk.
